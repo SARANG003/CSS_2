@@ -1,0 +1,37 @@
+body{
+    background-color: cadetblue;
+}
+
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block;
+}
+
+#box1{
+    background-image: url(MSD.jpg);
+}
+
+#box2{
+    background-image: url(MSD.jpg);
+    background-size: cover;
+}
+
+#box3{
+    background-image: url(MSD.jpg);
+    background-size: contain;
+}
+
+#box4{
+    background-image: url(MSD.jpg);
+    background-size: auto;
+}
+
+/* Background image property is used to set the image in the 
+   element background. But this is not properly show in the background.
+   So we use background size property and it contains cover, contain and auto.
+   Cover property can show the full image and make sure the element is fully covered.
+   Contain property can make sure the background image remains fully visible.
+   Auto is the default value.*/

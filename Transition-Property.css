@@ -1,0 +1,32 @@
+h1{
+    text-align: center;;
+}
+div{
+    width: 300px;
+    height: 300px;
+    background-color: blue;
+    border: 4px solid black;
+    text-align: center;
+    position: absolute;
+    left: 600px;
+    top: 250px;;
+    transition-property: all;
+    transition-duration: 2s;
+    transition-timing-function: linear;
+    /* transition-timing-function : ease-in / ease-out / linear / steps(any number).*/
+    transition-delay: 1s;
+}
+
+div:hover{
+    background-color: red;
+    color:white;
+    font-size: 20px;
+}
+
+div:active{
+    background-color: green;
+}
+
+/* Transition shorthand
+    transition: font-size 2s ease-in-out 0.2s;
+                property name | duration | timing-function | delay.*/

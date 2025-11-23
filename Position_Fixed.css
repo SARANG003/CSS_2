@@ -1,0 +1,19 @@
+body{
+    background-color: cadetblue;
+}
+
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block;
+}
+
+#box2{
+    position: fixed;
+    top: 30px;
+}
+
+/*Fixed position element having position relative to its browser page.
+  and also it can remove from the document flow.*/

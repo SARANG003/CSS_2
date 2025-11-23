@@ -1,0 +1,23 @@
+h1{
+    color: black;
+    background-color: tomato;
+    height: 200px;
+    width:300px;
+    border-width: 4px;
+    border-style: solid;
+    border-color: blue;
+}
+
+h4{
+    color: green;
+}
+
+
+p{
+    text-align: justify;
+    font-weight:bold;
+    font-size: 20px;
+    line-height: 20px;
+}
+
+/*Comments*/

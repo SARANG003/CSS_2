@@ -1,0 +1,28 @@
+body{
+    background-color: cadetblue;
+}
+
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block;
+}
+
+#box2{
+    position: relative;
+    top: 30px;
+    left: 30px;
+    z-index: 1;
+}
+
+#box3{
+    position: relative;
+    z-index: -1;
+}
+
+/*Z-index property shows if two elements is overlap then which elements 
+  looks upper over the other.
+  Here Box 2 z-index value is greater than the Box 3 z-index
+  and hence box 2 is visible over the box 3.*/

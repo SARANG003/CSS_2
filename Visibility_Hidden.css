@@ -1,0 +1,14 @@
+div{
+    height: 100px;
+    width: 100px;
+    padding:25px;
+    margin: 25px;
+    display: inline-block;
+}
+
+#one{
+    visibility: hidden;
+}
+
+/* In the visibility property space is reserved for the element but only it can 
+   be hidden from the output page*/

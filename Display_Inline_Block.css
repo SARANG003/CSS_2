@@ -1,0 +1,16 @@
+#one{
+    background-color: brown;
+    display: inline;
+}
+
+#two{
+    background-color: blueviolet;
+    display: block;
+}
+
+
+/* The output shows the inline element(div one) can only take width that can require
+   but another div can take full width as it shows the block element.
+   Div one cannot start on new line because it is inline. but div two start on new line
+   as it take full width (block element).
+*/

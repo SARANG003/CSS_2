@@ -1,0 +1,44 @@
+h1{
+    text-align: center;
+}
+
+#one{
+    text-align: center;
+    height: 100px;
+    width: 100px;
+    margin: 35px;
+    display: inline-block;
+    background-color: rgba(0, 255, 0, 0.20);
+}
+#two{
+    text-align: center;
+    height: 100px;
+    width: 100px;
+    margin: 35px;
+    background-color: rgba(0, 255, 0, 0.40);
+    display: inline-block;
+}
+#three{
+    text-align: center;
+    height: 100px;
+    width: 100px;
+    margin: 35px;
+    display: inline-block;
+    background-color: rgba(0, 255, 0, 0.60);
+}
+#four{
+    text-align: center;
+    height: 100px;
+    width: 100px;
+    margin: 35px;
+    display: inline-block;
+    background-color: rgba(0, 255, 0, 0.80);
+}
+#five{
+    text-align: center;
+    height: 100px;
+    width: 100px;
+    margin: 35px;
+    display: inline-block;
+    background-color: rgba(0, 255, 0, 1.0);
+}

@@ -1,0 +1,16 @@
+#box1{
+    height: 200px;
+    width: 200px;
+    background-color: green;
+}
+
+#box2{
+    height: 15vh;
+    width: 15vw;
+    background-color: yellow;
+}
+
+
+/* Unit vh and vw is basically a viewport height and viewport width.
+    Viewport height means browsers height.
+    In the program we set height : 15vh; means it box 2 takes 15% browser page height*/

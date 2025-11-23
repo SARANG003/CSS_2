@@ -1,0 +1,22 @@
+body{
+    background-color: cadetblue;
+}
+
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 2px solid black;
+    display: inline-block;
+}
+
+#box3{
+    position: absolute;
+    top: 10px;
+    right: 30px;
+}
+
+/* Absolute position element can set with respect to its parent element,
+   here parent element is body tag.
+   and left, right, top, bottom property work with the absolute position.
+   Also the box 3 can remove from the document flow. */
